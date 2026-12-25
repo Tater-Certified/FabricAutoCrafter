@@ -1,5 +1,5 @@
 plugins {
-    id 'net.fabricmc.fabric-loom' version '1.17-SNAPSHOT'
+    id 'net.fabricmc.fabric-loom' version '1.20-SNAPSHOT'
     id 'maven-publish'
 }
 
@@ -22,9 +22,9 @@ dependencies {
 
     // Fabric API. This is technically optional, but you probably want it anyway.
     implementation("net.fabricmc.fabric-api:fabric-api:${project.fabric_version}")
-    implementation(include("eu.pb4:polymer-core:0.18.2+26.3"))
+    implementation(include("eu.pb4:polymer-core:0.19.1+26.4.1"))
     implementation(include("xyz.nucleoid:server-translations-api:3.2.0+26.3"))
-    implementation("maven.modrinth:lithium:mc26.2-0.25.0-fabric")
+    implementation("maven.modrinth:lithium:mc26.4-0.27.1-fabric")
     include(implementation("com.moulberry:mixinconstraints:1.0.8"))
 }
 

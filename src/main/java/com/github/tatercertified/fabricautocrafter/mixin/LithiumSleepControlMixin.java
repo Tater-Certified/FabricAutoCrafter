@@ -26,6 +26,6 @@ public class LithiumSleepControlMixin {
 
     @Inject(method = "slotsChanged", at = @At("HEAD"))
     public void injectWakeUp(CallbackInfo ci) {
-        ((SleepingBlockEntity)blockEntity).wakeUpNow();
+        ((SleepingBlockEntity)blockEntity).lithium$stopSleeping();
     }
 }
